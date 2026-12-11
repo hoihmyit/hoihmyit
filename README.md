@@ -1,4 +1,11 @@
-## Hi there 👋
+- 👋 Hi, I'm @hoihmyit
+- 👀 I’m interested in building software
+- 🌱 I’m currently learning as much as I can
+- 👯 I’m looking to collaborate on building great software together!
+- 📫 How to reach me: hoihmyit@gmail.com
+
+
+<!-- ## Hi there 👋 -->
 
 <!--
 **hoihmyit/hoihmyit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
